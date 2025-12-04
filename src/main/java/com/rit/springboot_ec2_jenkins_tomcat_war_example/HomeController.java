@@ -15,7 +15,7 @@ public class HomeController {
 	@RequestMapping("/test")
 	public String test () {
 		
-		return"<body bgcolor=yellow>this is jenkins automation test</body>";
+		return"<body bgcolor=blue>this is jenkins automation test example</body>";
 		
 	}
 
